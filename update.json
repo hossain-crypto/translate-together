@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.1.2",
-  "apkUrl": "https://github.com/hossain-crypto/translate-together/releases/download/v0.1.2/TranslateTogether-v0.1.2.apk",
-  "changelog": "Video and audio call translation."
+  "versionCode": 4,
+  "versionName": "0.1.3",
+  "apkUrl": "https://github.com/hossain-crypto/translate-together/releases/download/v0.1.3/TranslateTogether-v0.1.3.apk",
+  "changelog": "Share link or room code. Better calls."
 }
